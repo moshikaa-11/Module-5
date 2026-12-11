@@ -1,6 +1,7 @@
 # Destructor in Python
 
 This project demonstrates how to implement a **destructor** in Python using a simple class.
+
 Name: Moshikaa Suresh
 
 Reg No:26000027
